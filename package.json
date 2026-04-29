@@ -1,0 +1,23 @@
+{
+  "name": "stock-price-tracker",
+  "version": "1.0.0",
+  "description": "A Node.js API that fetches real-time and historical stock prices from Yahoo Finance and stores data in Google Sheets. Demonstrates external API integration, data processing, and Google Cloud services.",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/stock-price-tracker"
+  },
+  "scripts": {
+    "start": "node proxy-server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.21.0",
+    "googleapis": "^144.0.0",
+    "yahoo-finance2": "^2.13.3"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "author": "Preeti",
+  "license": "MIT"
+}
