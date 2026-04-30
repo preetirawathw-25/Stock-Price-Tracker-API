@@ -4,7 +4,7 @@ A Node.js Express server that fetches real-time and historical stock price data 
 
 ---
 
-## 🚀 Tech Stack
+## Tech Stack
 
 | Category | Technology |
 |----------|------------|
@@ -16,7 +16,7 @@ A Node.js Express server that fetches real-time and historical stock price data 
 
 ---
 
-## 📋 Features
+## Features
 
 - **Real-time Stock Prices** — Fetches current market price for any Indian stock (NSE)
 - **Historical Data** — Retrieves last 100 days of daily stock data
@@ -27,7 +27,7 @@ A Node.js Express server that fetches real-time and historical stock price data 
 
 ---
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 pricer/
@@ -41,7 +41,7 @@ pricer/
 
 ---
 
-## 🛠️ What I Learned
+## What I Learnt
 
 Building this project taught me:
 
@@ -54,7 +54,7 @@ Building this project taught me:
 
 ---
 
-## ⚡ How to Run
+## How to Run
 
 ### Prerequisites
 - Node.js (v14+)
@@ -109,7 +109,7 @@ Server runs at `http://localhost:3000`
 
 ---
 
-## 📡 API Endpoints
+## API Endpoints
 
 ### Get Stock Data
 ```
@@ -154,15 +154,3 @@ The API stores data in Google Sheets with the following columns:
 ---
 
 
-
-## 📄 License
-
-MIT License — feel free to use this for learning or as a portfolio project!
-
----
-
-## 👤 Author
-
-**Preeti** — Aspiring Full-Stack Developer
-
-Built to demonstrate API integration and cloud skills.
